@@ -7,8 +7,8 @@
   services.gvfs.enable = true;
 
   # Enable the GNOME Desktop Environment.
-  services.xserver.displayManager.cosmic-greeter.enable = true;
-  services.xserver.desktopManager.cosmic.enable = true;
+  services.displayManager.cosmic-greeter.enable = true;
+  services.desktopManager.cosmic.enable = true;
 
   # Disabled for pipewire instead
   # hardware.pulseaudio = {
