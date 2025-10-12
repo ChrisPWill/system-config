@@ -9,7 +9,8 @@ in {
   imports = [
     (import ./hyprland.nix {agsHomePath = agsHomePath;}) # window manager
     ./lock.nix # swaylock, hypridle
-    (import ./widgets.nix {agsHomePath = agsHomePath;}) # widgets
+    # Disabled due to config issues
+    # (import ./widgets.nix {agsHomePath = agsHomePath;}) # widgets
   ];
 
   config = lib.mkIf (pkgs.stdenv.isLinux && !config.home.isWsl) {

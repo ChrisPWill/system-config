@@ -1,9 +1,14 @@
 {loginUser ? "cwilliams"}: {pkgs, ...}: {
   imports = [
-    (import ./hyprland {inherit loginUser;})
+    # No hyprland for now
+    # (import ./hyprland {inherit loginUser;})
   ];
 
   services.gvfs.enable = true;
+
+  # Enable the GNOME Desktop Environment.
+  services.xserver.displayManager.gdm.enable = true;
+  services.xserver.desktopManager.gnome.enable = true;
 
   # Disabled for pipewire instead
   # hardware.pulseaudio = {

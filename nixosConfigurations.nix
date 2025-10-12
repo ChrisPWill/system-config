@@ -45,6 +45,6 @@ in {
   };
   personal-vm = mkNixosConf {
     hostname = "personal-vm";
-    stateVersion = "24.05";
+    stateVersion = "25.05";
   };
 }
