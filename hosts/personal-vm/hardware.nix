@@ -40,6 +40,7 @@
     ];
 
   networking.useDHCP = lib.mkDefault true;
+  networking.interfaces.enp0s3.useDHCP = true;
   networking.firewall.allowedTCPPorts = [22];
 
   nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
