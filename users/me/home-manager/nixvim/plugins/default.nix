@@ -65,16 +65,11 @@ in {
 
   programs.nixvim.plugins = {
     # Bottom bar with statuses etc.
-    # airline = {
-    #   enable = true;
-    #   lazyLoad = {
-    #     settings = {
-    #       event = "VimEnter";
-    #     };
-    #   };
-    #   settings.powerline_fonts = 1;
-    #   settings.extensions = [];
-    lualine.enable = true;
+    airline = {
+      enable = true;
+      settings.powerline_fonts = 1;
+      settings.extensions = [];
+    };
 
     # Top bar with tabs etc.
     bufferline.enable = true;
@@ -84,14 +79,7 @@ in {
 
     # Conflict resolution plugin (co for choose ours, ct for choose theirs,
     # cb for both, c0 for none, ]x for next conflict, [x for prev conflict)
-    git-conflict = {
-      enable = true;
-      lazyLoad = {
-        settings = {
-          event = "DeferredUIEnter";
-        };
-      };
-    };
+    git-conflict.enable = true;
 
     # Shows git changes on left side
     gitgutter.enable = true;
@@ -116,16 +104,7 @@ in {
     nvim-tree = {
       enable = true;
 
-      openOnSetup = false;
-      lazyLoad = {
-        settings = {
-          event = "VimEnter";
-          keys = [
-            "<leader>nt"
-          ];
-        };
-      };
-
+      openOnSetup = true;
       settings = {
         hijack_cursor = true;
         modified.enable = true;
