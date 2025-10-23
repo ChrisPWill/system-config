@@ -149,6 +149,14 @@ in {
         programs = {
           home-manager.enable = true;
 
+          # Command history manager
+          # https://github.com/atuinsh/atuin
+          atuin = {
+            enable = true;
+            enableZshIntegration = true;
+            daemon.enable = true;
+          };
+
           # Nice colourful cat alternative
           # https://github.com/sharkdp/bat
           bat = {
